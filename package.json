@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0"},"dependencies":{"@vitejs/plugin-basic-ssl":"latest","eruda":"^3.4.3","phaser":"^3.90.0","planck":"^1.5.0","typescript":"latest","vite":"latest"}}
